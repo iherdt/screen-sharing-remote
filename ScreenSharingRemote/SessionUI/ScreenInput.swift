@@ -76,6 +76,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
     private var lastLockedMoveTime: TimeInterval = 0
     private var lockedMouseSpeed: CGFloat = 0
 
+    private var oneFingerScroll = ScrollStream()
     private var twoFingerScroll = ScrollStream()
     private var twoFingerPansView = false
     private var twoFingerTranslation = CGPoint.zero
@@ -199,6 +200,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
 
     func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         guard !drag.isDragging else { return }
+        let stopsGlide = controller.isScrollGlideMoving
         controller.stopScrollMomentum()
         view.takeKeyFocus()
         var began: [RemoteTouch] = []
@@ -219,7 +221,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
                     nativeTouches[touch] = nextNativeTouchID
                     began.append(nativeTouch(touch, phase: .began))
                 } else {
-                    fingerBegan(touch)
+                    fingerBegan(touch, stopsGlide: stopsGlide)
                 }
             case .indirectPointer: pointerBegan(touch, event: event)
             default: break
@@ -371,6 +373,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         enum Phase {
             case pending
             case pointing
+            case scrolling
             case dragging
         }
 
@@ -378,16 +381,24 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         let start: CGPoint
         let startTime: TimeInterval
         let startPointer: CGPoint
+        /// One-finger scrolling: a swipe scrolls what is under the finger
+        /// instead of moving the pointer, and the pointer follows the finger.
+        let scrolls: Bool
+        /// The touch landed on a moving scroll glide and stopped it, so
+        /// lifting it again is not a click.
+        let stoppedGlide: Bool
         var last: CGPoint
         var phase = Phase.pending
         var travel: CGFloat = 0
         private var samples: [(point: CGPoint, time: TimeInterval)]
 
-        init(touch: UITouch, location: CGPoint, pointer: CGPoint) {
+        init(touch: UITouch, location: CGPoint, pointer: CGPoint, scrolls: Bool, stoppedGlide: Bool) {
             self.touch = touch
             start = location
             startTime = touch.timestamp
             startPointer = pointer
+            self.scrolls = scrolls
+            self.stoppedGlide = stoppedGlide
             last = location
             samples = [(location, touch.timestamp)]
         }
@@ -410,7 +421,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         }
     }
 
-    private func fingerBegan(_ touch: UITouch) {
+    private func fingerBegan(_ touch: UITouch, stopsGlide: Bool) {
         if fingers.isEmpty { fingersTouchDirectly = controller.touchesDirectly }
         fingers.insert(touch)
         guard !fingersTouchDirectly else {
@@ -421,7 +432,17 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
             if let finger { end(finger, liftedAt: nil) }
             return
         }
-        let next = Finger(touch: touch, location: touch.location(in: view), pointer: controller.pointerPosition)
+        let location = touch.location(in: view)
+        let scrolls = AppSettings.shared.oneFingerScrolls && controller.isControlling
+        let pointer = controller.pointerPosition
+        // With one-finger scrolling the pointer cannot be moved on its own,
+        // so it jumps under the finger as soon as the finger comes down:
+        // the tap, scroll, press or two-finger gesture that follows then
+        // acts on what is being touched.
+        if scrolls, view.imageRect.contains(location) {
+            controller.movePointer(to: touchPoint(for: location))
+        }
+        let next = Finger(touch: touch, location: location, pointer: pointer, scrolls: scrolls, stoppedGlide: scrolls && stopsGlide)
         finger = next
         guard controller.isControlling else { return }
         view.pressIndicator.beginHold(delay: Self.pressIndicatorDelay, duration: Self.pressHold - Self.pressIndicatorDelay)
@@ -442,8 +463,30 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         let delta = CGPoint(x: location.x - finger.last.x, y: location.y - finger.last.y)
         finger.record(location, at: touch.timestamp)
         if finger.phase == .pending, finger.travel > Self.tapSlop {
-            finger.phase = .pointing
             view.pressIndicator.dismiss()
+            if finger.scrolls {
+                // The travel up to here told a swipe from a tap. It is not
+                // scrolled, so the content does not jump when the swipe starts.
+                finger.phase = .scrolling
+                oneFingerScroll = ScrollStream(usesPhases: controller.sendsGesturesToMac)
+                return
+            }
+            finger.phase = .pointing
+        }
+        if finger.scrolls {
+            switch finger.phase {
+            case .scrolling:
+                scroll(&oneFingerScroll, by: delta)
+            case .dragging:
+                if view.imageRect.contains(location) {
+                    controller.movePointer(to: touchPoint(for: location))
+                    view.keepPointerVisible()
+                }
+                drag.begin(with: touch, relative: false)
+            case .pending, .pointing:
+                break
+            }
+            return
         }
         let velocity = finger.velocity(at: touch.timestamp)
         movePointer(by: delta, speed: hypot(velocity.x, velocity.y))
@@ -466,7 +509,7 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         holdTask = nil
         switch finger.phase {
         case .pending:
-            guard let time, finger.isTap(endedAt: time), controller.isControlling else { break }
+            guard let time, finger.isTap(endedAt: time), controller.isControlling, !finger.stoppedGlide else { break }
             // A tap inside the remote image clicks at the tapped point, so the
             // pointer jumps to the finger. Taps outside the image (letterbox)
             // keep the classic trackpad behavior: click where the pointer is.
@@ -478,6 +521,12 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
             controller.click(.primary)
         case .pointing:
             break
+        case .scrolling:
+            if let time {
+                endScroll(&oneFingerScroll, velocity: finger.velocity(at: time), cancelled: false)
+            } else {
+                endScroll(&oneFingerScroll, velocity: .zero, cancelled: true)
+            }
         case .dragging:
             controller.release(.primary)
         }
@@ -487,6 +536,9 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         holdTask?.cancel()
         holdTask = nil
         finger.phase = .dragging
+        if finger.scrolls, view.imageRect.contains(finger.last) {
+            controller.movePointer(to: touchPoint(for: finger.last))
+        }
         controller.press(.primary, clickCount: 1)
         view.pressIndicator.press()
         if #available(iOS 17.5, *) {
@@ -658,6 +710,10 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
             pinchLocation = gesture.location(in: view)
             pinchAnchor = view.imagePoint(for: pinchLocation)
         case .changed:
+            // Follow the fingers, so a pinch also moves the zoomed picture.
+            // With one-finger scrolling the pointer no longer drags the view
+            // along, and this is how to reach the rest of the picture.
+            if gesture.numberOfTouches >= 2 { pinchLocation = gesture.location(in: view) }
             let zoom = pinchStartZoom * gesture.scale
             if zoom > 1 {
                 view.setZoom(zoom, keeping: pinchAnchor, at: pinchLocation)

@@ -11,10 +11,11 @@ Screen Sharing Remote focuses on interaction quality in direct-touch mode:
 * **Exact taps.** Clicks land precisely where your finger touches, on touch down, move, and lift. An optional offset (`touchOffsetPoints`) can float the pointer above the fingertip instead; the default is 0 for exact 1:1 mapping.
 * **No dropped points.** Every real intermediate touch sample is sent to the remote Mac (via coalesced touches), so fast strokes stay precise.
 * **Predicted cursor.** The local cursor is drawn at UIKit's predicted touch position, about one frame ahead of your finger. Predictions are display-only and never reach the server; the next real sample always corrects them.
+* **One-finger scrolling.** Swipe with one finger to scroll what is under it, as on iPhone, with a glide when you lift. A tap clicks where you touch, and touch and hold starts a drag. Two fingers still scroll. Turn it off with the One-Finger Scrolling button in the session toolbar, or under Settings › Control, to get trackpad mode back, where one finger moves the pointer.
 
 Both behaviors are tunable in `ScreenSharingRemote/SessionUI/ScreenInput.swift` (`touchOffsetPoints`, `touchPredictionEnabled`).
 
-Trackpad (relative) mode, gestures, pinch, rotation, scrolling, and drag handling are unchanged.
+Pinch, rotation, two-finger scrolling, and trackpad (relative) mode with One-Finger Scrolling off are unchanged.
 
 ## App Store build scope
 

@@ -73,10 +73,17 @@ private struct ControlSettingsView: View {
                     }
                 }
                 #if os(iOS)
-                Section("Behavior") {
+                Section {
+                    Toggle(isOn: Binding(get: { settings.oneFingerScrolls }, set: { settings.oneFingerScrolls = $0 })) {
+                        Label("One-Finger Scrolling", systemImage: "hand.draw")
+                    }
                     Toggle(isOn: Binding(get: { settings.pinchZooms }, set: { settings.pinchZooms = $0 })) {
                         Label("Pinch to Zoom", systemImage: "arrow.up.left.and.down.right.magnifyingglass")
                     }
+                } header: {
+                    Text("Behavior")
+                } footer: {
+                    Text("When One-Finger Scrolling is off, one finger moves the pointer and two fingers scroll.")
                 }
                 #endif
             }

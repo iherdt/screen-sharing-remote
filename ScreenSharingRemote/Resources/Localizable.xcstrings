@@ -68628,6 +68628,310 @@
         }
       }
     },
+    "One-Finger Scrolling" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التمرير بإصبع واحد"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Превъртане с един пръст"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "এক আঙুলে স্ক্রোল"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desplaçament amb un dit"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posouvání jedním prstem"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rulning med én finger"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrollen mit einem Finger"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κύλιση με ένα δάχτυλο"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desplazamiento con un dedo"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desplazamiento con un dedo"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vieritys yhdellä sormella"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Défilement à un doigt"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Défilement à un doigt"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "એક આંગળીથી સ્ક્રોલિંગ"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גלילה באצבע אחת"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "एक उँगली से स्क्रॉलिंग"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listanje jednim prstom"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés egy ujjal"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gulir dengan Satu Jari"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scorrimento con un dito"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1本指でスクロール"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бір саусақпен айналдыру"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಒಂದು ಬೆರಳಿನ ಸ್ಕ್ರಾಲಿಂಗ್"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 손가락으로 스크롤"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slinkimas vienu pirštu"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ഒരു വിരൽ കൊണ്ട് സ്ക്രോളിംഗ്"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "एका बोटाने स्क्रोलिंग"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skrol Satu Jari"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rulling med én finger"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrollen met één vinger"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଗୋଟିଏ ଆଙ୍ଗୁଠିରେ ସ୍କ୍ରୋଲିଂ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਇੱਕ ਉਂਗਲ ਨਾਲ ਸਕ੍ਰੌਲਿੰਗ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przewijanie jednym palcem"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rolagem com Um Dedo"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deslocação com um dedo"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derulare cu un deget"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прокрутка одним пальцем"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rolovanie jedným prstom"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drsenje z enim prstom"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rulla med ett finger"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ஒரு விரல் ஸ்க்ரோலிங்"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ఒక వేలితో స్క్రోలింగ్"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลื่อนด้วยนิ้วเดียว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tek Parmakla Kaydırma"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прокручування одним пальцем"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ایک انگلی سے اسکرولنگ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuộn bằng một ngón tay"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "單指捲動"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "单指滚动"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "單指捲動"
+          }
+        }
+      }
+    },
     "Open Settings" : {
       "localizations" : {
         "ar" : {
@@ -112748,6 +113052,310 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "連接巧控鍵盤時，本機 %1$@ 語音輸入和 %2$@ Emoji 輸入面板也可以使用。"
+          }
+        }
+      }
+    },
+    "When One-Finger Scrolling is off, one finger moves the pointer and two fingers scroll." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند إيقاف «التمرير بإصبع واحد»، يحرّك إصبع واحد المؤشر ويتم التمرير بإصبعين."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когато „Превъртане с един пръст“ е изключено, един пръст движи показалеца, а два пръста превъртат."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“এক আঙুলে স্ক্রোল” বন্ধ থাকলে এক আঙুল পয়েন্টার সরায় এবং দুই আঙুলে স্ক্রোল হয়।"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quan «Desplaçament amb un dit» està desactivat, un dit mou el punter i dos dits desplacen."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je volba „Posouvání jedním prstem“ vypnutá, jeden prst pohybuje ukazatelem a dva prsty posouvají."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når “Rulning med én finger” er slået fra, flytter én finger markøren, og to fingre ruller."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn „Scrollen mit einem Finger“ deaktiviert ist, bewegt ein Finger den Zeiger und zwei Finger scrollen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν η «Κύλιση με ένα δάχτυλο» είναι απενεργοποιημένη, το ένα δάχτυλο μετακινεί τον δείκτη και τα δύο δάχτυλα κάνουν κύλιση."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si «Desplazamiento con un dedo» está desactivado, un dedo mueve el puntero y dos dedos desplazan."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si “Desplazamiento con un dedo” está desactivado, un dedo mueve el puntero y dos dedos desplazan."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun ”Vieritys yhdellä sormella” on pois päältä, yksi sormi liikuttaa osoitinta ja kaksi sormea vierittää."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque « Défilement à un doigt » est désactivé, un doigt déplace le pointeur et deux doigts font défiler."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque « Défilement à un doigt » est désactivé, un doigt déplace le pointeur et deux doigts font défiler."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“એક આંગળીથી સ્ક્રોલિંગ” બંધ હોય ત્યારે, એક આંગળી પૉઇન્ટર ખસેડે છે અને બે આંગળીઓ સ્ક્રોલ કરે છે."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כאשר ״גלילה באצבע אחת״ כבויה, אצבע אחת מזיזה את המצביע ושתי אצבעות גוללות."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“एक उँगली से स्क्रॉलिंग” बंद होने पर, एक उँगली पॉइंटर को हिलाती है और दो उँगलियाँ स्क्रॉल करती हैं।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kad je „Listanje jednim prstom” isključeno, jedan prst pomiče pokazivač, a dva prsta listaju."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ha a „Görgetés egy ujjal” ki van kapcsolva, egy ujj a mutatót mozgatja, két ujj pedig görget."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat “Gulir dengan Satu Jari” mati, satu jari menggerakkan penunjuk dan dua jari menggulir."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando “Scorrimento con un dito” è disattivato, un dito sposta il puntatore e due dita scorrono."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「1本指でスクロール」がオフのときは、1本指でポインタを動かし、2本指でスクロールします。"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Бір саусақпен айналдыру» өшірулі болғанда, бір саусақ меңзерді жылжытады, ал екі саусақ айналдырады."
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ಒಂದು ಬೆರಳಿನ ಸ್ಕ್ರಾಲಿಂಗ್” ಆಫ್ ಆಗಿರುವಾಗ, ಒಂದು ಬೆರಳು ಪಾಯಿಂಟರ್ ಅನ್ನು ಸರಿಸುತ್ತದೆ ಮತ್ತು ಎರಡು ಬೆರಳುಗಳು ಸ್ಕ್ರಾಲ್ ಮಾಡುತ್ತವೆ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "‘한 손가락으로 스크롤’이 꺼져 있으면 한 손가락으로 포인터를 움직이고 두 손가락으로 스크롤합니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kai „Slinkimas vienu pirštu“ išjungtas, vienas pirštas judina žymeklį, o du pirštai slenka."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ഒരു വിരൽ കൊണ്ട് സ്ക്രോളിംഗ്” ഓഫായിരിക്കുമ്പോൾ, ഒരു വിരൽ പോയിന്റർ നീക്കുന്നു, രണ്ട് വിരലുകൾ സ്ക്രോൾ ചെയ്യുന്നു."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“एका बोटाने स्क्रोलिंग” बंद असताना, एक बोट पॉइंटर हलवते आणि दोन बोटे स्क्रोल करतात."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apabila “Skrol Satu Jari” dimatikan, satu jari menggerakkan penuding dan dua jari menskrol."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når «Rulling med én finger» er av, flytter én finger pekeren, og to fingre ruller."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als ‘Scrollen met één vinger’ uit staat, verplaatst één vinger de aanwijzer en scrollen twee vingers."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ଗୋଟିଏ ଆଙ୍ଗୁଠିରେ ସ୍କ୍ରୋଲିଂ” ବନ୍ଦ ଥିବାବେଳେ, ଗୋଟିଏ ଆଙ୍ଗୁଠି ପଏଣ୍ଟରକୁ ଘୁଞ୍ଚାଏ ଏବଂ ଦୁଇଟି ଆଙ୍ଗୁଠି ସ୍କ୍ରୋଲ୍ କରେ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ਇੱਕ ਉਂਗਲ ਨਾਲ ਸਕ੍ਰੌਲਿੰਗ” ਬੰਦ ਹੋਣ ’ਤੇ, ਇੱਕ ਉਂਗਲ ਪੁਆਇੰਟਰ ਨੂੰ ਹਿਲਾਉਂਦੀ ਹੈ ਅਤੇ ਦੋ ਉਂਗਲਾਂ ਸਕ੍ਰੌਲ ਕਰਦੀਆਂ ਹਨ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy opcja „Przewijanie jednym palcem” jest wyłączona, jeden palec przesuwa wskaźnik, a dwa palce przewijają."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando “Rolagem com Um Dedo” está desativada, um dedo move o ponteiro e dois dedos rolam."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando “Deslocação com um dedo” está desativada, um dedo move o ponteiro e dois dedos deslocam."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Când „Derulare cu un deget” este dezactivată, un deget mută cursorul, iar două degete derulează."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда «Прокрутка одним пальцем» выключена, один палец двигает указатель, а два пальца прокручивают."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keď je možnosť „Rolovanie jedným prstom“ vypnutá, jeden prst pohybuje ukazovateľom a dva prsty rolujú."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ko je možnost »Drsenje z enim prstom« izklopljena, en prst premika kazalec, dva prsta pa drsita."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När ”Rulla med ett finger” är av flyttar ett finger pekaren och två fingrar rullar."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ஒரு விரல் ஸ்க்ரோலிங்” ஆஃப் ஆக இருக்கும்போது, ஒரு விரல் பாயிண்டரை நகர்த்தும், இரண்டு விரல்கள் ஸ்க்ரோல் செய்யும்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ఒక వేలితో స్క్రోలింగ్” ఆఫ్‌లో ఉన్నప్పుడు, ఒక వేలు పాయింటర్‌ను కదిలిస్తుంది, రెండు వేళ్లు స్క్రోల్ చేస్తాయి."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อปิด “เลื่อนด้วยนิ้วเดียว” นิ้วเดียวจะเลื่อนตัวชี้ และสองนิ้วจะเลื่อนหน้าจอ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Tek Parmakla Kaydırma” kapalıyken tek parmak imleci hareket ettirir, iki parmak kaydırır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коли «Прокручування одним пальцем» вимкнено, один палець рухає вказівник, а два пальці прокручують."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جب ”ایک انگلی سے اسکرولنگ“ بند ہو تو ایک انگلی پوائنٹر کو حرکت دیتی ہے اور دو انگلیاں اسکرول کرتی ہیں۔"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi tắt “Cuộn bằng một ngón tay”, một ngón tay di chuyển con trỏ và hai ngón tay cuộn."
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉「單指捲動」時，單指移動指標，雙指捲動。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭“单指滚动”时，单指移动指针，双指滚动。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉「單指捲動」時，單指移動指標，雙指捲動。"
           }
         }
       }

@@ -12,6 +12,7 @@ final class AppSettings {
         static let showsDebugInfo = "showsDebugInfo"
         static let cursorStyle = "cursorStyle"
         static let pinchZooms = "pinchZooms"
+        static let oneFingerScrolls = "oneFingerScrolls"
         static let pictureFillsScreen = "pictureFillsScreen"
         static let computerLayout = "computerLayout"
         static let computerOrder = "computerOrder"
@@ -29,6 +30,12 @@ final class AppSettings {
     #if os(iOS)
     var pinchZooms: Bool {
         didSet { store.set(pinchZooms, for: Key.pinchZooms) }
+    }
+
+    /// A one-finger swipe scrolls, as on iPhone. Off: one finger moves the
+    /// pointer like a trackpad and scrolling takes two fingers.
+    var oneFingerScrolls: Bool {
+        didSet { store.set(oneFingerScrolls, for: Key.oneFingerScrolls) }
     }
 
     var pictureFillsScreen: Bool {
@@ -67,6 +74,7 @@ final class AppSettings {
         cursorStyle = store.value(CursorStyle.self, for: Key.cursorStyle) ?? .system
         #if os(iOS)
         pinchZooms = store.value(Bool.self, for: Key.pinchZooms) ?? (UIDevice.current.userInterfaceIdiom == .phone)
+        oneFingerScrolls = store.value(Bool.self, for: Key.oneFingerScrolls) ?? true
         pictureFillsScreen = store.value(Bool.self, for: Key.pictureFillsScreen) ?? true
         #endif
         computerLayout = store.value(ComputerLayout.self, for: Key.computerLayout) ?? .grid

@@ -269,6 +269,7 @@ final class SessionController: Identifiable {
     }
     private(set) var hasPicture = false
     @PerceptionIgnored private var isScrollGliding = false
+    @PerceptionIgnored private var scrollGlideEnd: TimeInterval = 0
 
     @PerceptionIgnored private var server: ServerAuthentication?
     @PerceptionIgnored private var probeTask: Task<Void, Never>?
@@ -1929,11 +1930,22 @@ final class SessionController: Identifiable {
     }
 
     func startScrollMomentum(pixelsPerSecond velocity: CGPoint) {
-        guard sendsGesturesToMac, hypot(velocity.x, velocity.y) > 50 else { return }
+        let speed = hypot(velocity.x, velocity.y)
+        guard sendsGesturesToMac, speed > 50 else { return }
         isScrollGliding = true
+        // The glide loses 0.6% of its speed every millisecond and stops below
+        // 10 per second (momentumDecayPerMs and momentumStopVelocity in
+        // internal/rfb/gesture.go), so it lasts ln(speed / 10) / 6.018 seconds.
+        scrollGlideEnd = CACurrentMediaTime() + log(speed / 10) / 6.018
         let point = serverPoint(pointerPosition)
         let velocity = pictureTurns.pictureVector(velocity)
         session?.startScrollMomentum(x: Int(point.x), y: Int(point.y), velocityX: Double(velocity.x), velocityY: Double(velocity.y))
+    }
+
+    /// Whether a glide started by `startScrollMomentum` is still moving the
+    /// content. A touch that lands on it stops it and is not a click.
+    var isScrollGlideMoving: Bool {
+        isScrollGliding && CACurrentMediaTime() < scrollGlideEnd
     }
 
     func stopScrollMomentum() {
