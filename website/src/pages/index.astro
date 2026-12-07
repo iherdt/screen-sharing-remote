@@ -209,19 +209,20 @@ const features = [
     font-size: clamp(1.5rem, 3.4vw, 2.1rem);
   }
 
-  /* Footer */
-  footer {
+  /* Footer. footer.wrap, not footer: the .wrap rule above is more specific
+     than a bare element selector and would otherwise reset the padding to 0 20px. */
+  footer.wrap {
     border-top: 1px solid var(--card-border);
-    padding: 26px 20px 44px;
+    padding: 32px 20px 56px;
     color: var(--text-3);
     font-size: 0.88rem;
     text-align: center;
   }
   footer nav {
     display: flex;
-    gap: 18px;
+    gap: 10px 22px;
     justify-content: center;
-    margin-bottom: 12px;
+    margin-bottom: 20px;
     flex-wrap: wrap;
   }
 </style>
