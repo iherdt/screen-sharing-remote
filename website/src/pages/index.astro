@@ -1,44 +1,45 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
-const APP_STORE_URL = "https://apps.apple.com/app/id6833296367";
-const SOURCE_URL = "https://github.com/iherdt/screen-sharing-remote";
+import { APP_STORE_URL, SOURCE_URL, features, faq } from "../data/site";
 
-const features = [
+// Structured data for search engines. It states only what this page itself says.
+const jsonLd = [
   {
-    icon: "👉",
-    title: "Scroll With One Finger",
-    body: "Swipe to scroll what's under your finger, just like on iPhone, with a smooth glide when you lift. Prefer a trackpad? Switch with one tap.",
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    name: "Screen Sharing Remote",
+    url: "https://screensharingremote.app/",
+    description:
+      "An iPhone and iPad client for Apple Screen Sharing. See your Mac's screen and control it from the touchscreen, with taps that land exactly where you touch and one-finger scrolling.",
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "iOS 15 or later, iPadOS 15 or later",
+    installUrl: APP_STORE_URL,
+    image: "https://screensharingremote.app/icon-512.png",
+    offers: { "@type": "Offer", price: "0.99", priceCurrency: "USD" },
+    author: { "@type": "Person", name: "Ilja Herdt" },
+    license: "https://www.gnu.org/licenses/gpl-3.0.html",
+    codeRepository: SOURCE_URL,
   },
   {
-    icon: "👆",
-    title: "Taps That Land",
-    body: "The pointer jumps to exactly where you touch, then clicks there. No trackpad shuffling to reach a button.",
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Screen Sharing Remote",
+    url: "https://screensharingremote.app/",
   },
   {
-    icon: "⚡",
-    title: "No Dropped Points",
-    body: "Every intermediate touch sample is sent to your Mac, so fast strokes and quick gestures stay precise.",
-  },
-  {
-    icon: "🖥️",
-    title: "Predicted Cursor",
-    body: "The cursor is drawn at the predicted touch position, about a frame ahead of your finger. It never feels behind.",
-  },
-  {
-    icon: "⌨️",
-    title: "Full Keyboard and Gestures",
-    body: "Type, pinch, rotate, and drag. Trackpad mode is one tap away when you want fine control.",
-  },
-  {
-    icon: "🔒",
-    title: "Private by Design",
-    body: "No account, no analytics, no relay server. Your iPhone talks directly to your Mac over Apple Screen Sharing, the protocol your Macs already speak.",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
   },
 ];
 ---
 
-<Layout>
+<Layout jsonLd={jsonLd}>
   <header class="wrap hero">
     <img class="icon" src="/app-icon.png" alt="Screen Sharing Remote app icon" width="96" height="96" />
     <h1>Your Mac, on your iPhone,<br /><span class="grad">under your finger.</span></h1>
@@ -67,6 +68,20 @@ const features = [
             <h3>{f.title}</h3>
             <p>{f.body}</p>
           </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="wrap questions" id="questions">
+    <h2>Questions</h2>
+    <div class="qa">
+      {
+        faq.map((item) => (
+          <details>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
         ))
       }
     </div>
@@ -198,6 +213,53 @@ const features = [
   .card p {
     color: var(--text-2);
     font-size: 0.95rem;
+  }
+
+  /* Questions */
+  .questions {
+    padding: 24px 20px 8px;
+    text-align: center;
+  }
+  .questions h2 {
+    font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+    margin-bottom: 22px;
+  }
+  .qa {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: left;
+    display: grid;
+    gap: 10px;
+  }
+  details {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary::after {
+    content: "+";
+    color: var(--text-3);
+    font-weight: 400;
+  }
+  details[open] summary::after {
+    content: "\2212";
+  }
+  details p {
+    color: var(--text-2);
+    font-size: 0.95rem;
+    margin-top: 10px;
   }
 
   /* Final CTA */

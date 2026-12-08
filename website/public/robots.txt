@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://screensharingremote.app/sitemap.xml
+
+# For AI assistants: a plain text summary of the app and this site is at https://screensharingremote.app/llms.txt

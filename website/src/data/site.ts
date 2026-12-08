@@ -1,0 +1,69 @@
+// The facts the homepage, its structured data and /llms-full.txt all draw from, so a change is
+// made once.
+
+export const APP_STORE_URL = "https://apps.apple.com/app/id6833296367";
+export const SOURCE_URL = "https://github.com/iherdt/screen-sharing-remote";
+
+export const features = [
+  {
+    icon: "👉",
+    title: "Scroll With One Finger",
+    body: "Swipe to scroll what's under your finger, just like on iPhone, with a smooth glide when you lift. Prefer a trackpad? Switch with one tap.",
+  },
+  {
+    icon: "👆",
+    title: "Taps That Land",
+    body: "The pointer jumps to exactly where you touch, then clicks there. No trackpad shuffling to reach a button.",
+  },
+  {
+    icon: "⚡",
+    title: "No Dropped Points",
+    body: "Every intermediate touch sample is sent to your Mac, so fast strokes and quick gestures stay precise.",
+  },
+  {
+    icon: "🖥️",
+    title: "Predicted Cursor",
+    body: "The cursor is drawn at the predicted touch position, about a frame ahead of your finger. It never feels behind.",
+  },
+  {
+    icon: "⌨️",
+    title: "Full Keyboard and Gestures",
+    body: "Type, pinch, rotate, and drag. Trackpad mode is one tap away when you want fine control.",
+  },
+  {
+    icon: "🔒",
+    title: "Private by Design",
+    body: "No account, no analytics, no relay server. Your iPhone talks directly to your Mac over Apple Screen Sharing, the protocol your Macs already speak.",
+  },
+];
+
+export const faq = [
+  {
+    q: "What do I need on my Mac?",
+    a: "Turn on Screen Sharing in System Settings, General, Sharing. The app finds Macs on your network, or you can type a Mac's address. You sign in with a user account on that Mac.",
+  },
+  {
+    q: "Does it work away from home?",
+    a: "The app connects straight to your Mac, with no server in between, so your iPhone has to be able to reach the Mac: on the same network, or through a VPN you already use to reach it.",
+  },
+  {
+    q: "How does one-finger scrolling work?",
+    a: "Swipe with one finger to scroll what is under it, as on iPhone, with a glide when you lift. A tap clicks where you touch, and touch and hold starts a drag. To get trackpad mode back, where one finger moves the pointer, tap the One-Finger Scrolling button in the session toolbar or turn it off in Settings.",
+  },
+  {
+    q: "Does it work on iPad?",
+    a: "Yes. It runs on iPhone and iPad with iOS or iPadOS 15 or later.",
+  },
+  {
+    q: "What data does the app collect?",
+    a: "None. There is no account, no analytics, no advertising and no tracking. Screen contents, input and passwords travel only between your iPhone and your Mac. The App Store privacy label is Data Not Collected.",
+  },
+  {
+    q: "Is it open source?",
+    a: "Yes. The complete source code of the App Store app is on GitHub under the GPLv3 license. You can buy it for $0.99 or build it yourself.",
+  },
+  {
+    q: "Is this an Apple app?",
+    a: "No. Screen Sharing Remote is an independent app by Ilja Herdt. It speaks the same Screen Sharing protocol that Macs use with each other, and is not affiliated with or endorsed by Apple.",
+  },
+];
