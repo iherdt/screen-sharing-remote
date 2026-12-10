@@ -1,8 +1,8 @@
 import type { APIRoute } from "astro";
-import { APP_STORE_CANONICAL_URL, SOURCE_URL, features, faq, setupSteps } from "../data/site";
+import { APP_STORE_CANONICAL_URL, SOURCE_URL, features, faq, setupSteps, sitePages } from "../data/site";
 
 // Tools a browser assistant can call on this site (WebMCP, document.modelContext). All of them
-// only read: the app's facts, where to get it, how to set it up, and the questions with
+// only read: the app's facts, where to get it, how to set it up, the list of pages, and the questions with
 // answers, the same text the pages show. Nothing is sent anywhere; the one request is for
 // /llms.txt on this site.
 const data = {
@@ -17,6 +17,7 @@ const data = {
     needs: "A Mac with Screen Sharing turned on that the iPhone or iPad can reach. Nothing has to be installed on the Mac.",
     steps: setupSteps,
   },
+  pages: sitePages,
   entries: [
     ...faq.map((item) => ({ kind: "question", title: item.q, text: item.a })),
     ...features.map((f) => ({ kind: "feature", title: f.title, text: f.body })),
@@ -63,6 +64,15 @@ const script = `(function () {
     inputSchema: noInput,
     annotations: readOnly,
     execute: function () { return Promise.resolve(JSON.stringify(DATA.setup)); }
+  });
+
+  register({
+    name: "list_pages",
+    title: "Pages on this site",
+    description: "List the pages and files of screensharingremote.app, so you can go to the right one: home, about, contact, pricing, privacy policy, terms, and the plain text summaries. Returns each title, address and what it covers.",
+    inputSchema: noInput,
+    annotations: readOnly,
+    execute: function () { return Promise.resolve(JSON.stringify({ pages: DATA.pages })); }
   });
 
   register({

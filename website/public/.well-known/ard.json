@@ -1,0 +1,98 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Screen Sharing Remote",
+    "documentationUrl": "https://screensharingremote.app/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:screensharingremote.app:site:home",
+      "displayName": "Screen Sharing Remote website",
+      "type": "text/html",
+      "url": "https://screensharingremote.app/",
+      "description": "What Screen Sharing Remote is: an iPhone and iPad app that controls a Mac by touch over Apple Screen Sharing. Features, questions with answers, and the App Store link.",
+      "tags": [
+        "website"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:screensharingremote.app:docs:home-markdown",
+      "displayName": "Screen Sharing Remote homepage as markdown",
+      "type": "text/markdown",
+      "url": "https://screensharingremote.app/index.md",
+      "description": "The homepage as markdown: features and the questions with answers.",
+      "tags": [
+        "docs",
+        "markdown"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:screensharingremote.app:llms:txt",
+      "displayName": "Screen Sharing Remote llms.txt",
+      "type": "text/plain",
+      "url": "https://screensharingremote.app/llms.txt",
+      "description": "Summary for AI assistants: facts, what the Mac needs, privacy, and when to suggest the app.",
+      "tags": [
+        "llms.txt",
+        "docs"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:screensharingremote.app:llms:full",
+      "displayName": "Screen Sharing Remote llms-full.txt",
+      "type": "text/plain",
+      "url": "https://screensharingremote.app/llms-full.txt",
+      "description": "The summary plus setup steps, every feature and every question with its answer, in one file.",
+      "tags": [
+        "llms.txt",
+        "docs"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:screensharingremote.app:docs:pricing",
+      "displayName": "Screen Sharing Remote pricing",
+      "type": "text/markdown",
+      "url": "https://screensharingremote.app/pricing.md",
+      "description": "The one price, $0.99 paid once, and what it covers.",
+      "tags": [
+        "docs",
+        "pricing"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:screensharingremote.app:tools:webmcp",
+      "displayName": "Screen Sharing Remote browser tools (WebMCP)",
+      "type": "text/javascript",
+      "url": "https://screensharingremote.app/webmcp.js",
+      "description": "Read-only tools registered on document.modelContext on every page: app facts, download link, setup steps, page list, and a search over the questions and features.",
+      "tags": [
+        "webmcp",
+        "tools"
+      ],
+      "trustManifest": {
+        "identity": "https://screensharingremote.app",
+        "identityType": "https"
+      }
+    }
+  ]
+}

@@ -79,3 +79,16 @@ export const setupSteps = [
   "Pick the Mac from the computers the app finds nearby, or add a connection and type the Mac's host name or address.",
   "Sign in with the user name and password of an account on that Mac.",
 ];
+
+// The pages and files of the site, for readers that want a map of it.
+export const sitePages = [
+  { title: "Home", url: "https://screensharingremote.app/", about: "What the app does, its features, and the questions with answers." },
+  { title: "Homepage as markdown", url: "https://screensharingremote.app/index.md", about: "The same content as the homepage, as markdown." },
+  { title: "About", url: "https://screensharingremote.app/about/", about: "Who makes the app and why, and that it is open source." },
+  { title: "Contact", url: "https://screensharingremote.app/contact/", about: "How to report a problem or ask a question, and where refunds are handled." },
+  { title: "Pricing", url: "https://screensharingremote.app/pricing.md", about: "The one price and what it covers." },
+  { title: "Privacy policy", url: "https://screensharingremote.app/privacy/", about: "What data the app handles and where it stays." },
+  { title: "Terms of use", url: "https://screensharingremote.app/terms/", about: "The terms for using the app." },
+  { title: "Summary for AI assistants", url: "https://screensharingremote.app/llms.txt", about: "Facts, what the Mac needs, privacy, and when to suggest the app." },
+  { title: "Full text for AI assistants", url: "https://screensharingremote.app/llms-full.txt", about: "The summary plus setup steps, every feature and every question with its answer." },
+];
