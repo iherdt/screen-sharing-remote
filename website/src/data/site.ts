@@ -70,3 +70,12 @@ export const faq = [
     a: "No. Screen Sharing Remote is an independent app by Ilja Herdt. It speaks the same Screen Sharing protocol that Macs use with each other, and is not affiliated with or endorsed by Apple.",
   },
 ];
+
+// How to get from nothing to a first session, in order.
+export const setupSteps = [
+  "On the Mac, open System Settings, General, Sharing, and turn on Screen Sharing.",
+  "Put the iPhone or iPad on a network that can reach the Mac: the same network, or a VPN you already use to reach it.",
+  "Install Screen Sharing Remote from the App Store and open it. Allow local network access when asked, so the app can find your Macs.",
+  "Pick the Mac from the computers the app finds nearby, or add a connection and type the Mac's host name or address.",
+  "Sign in with the user name and password of an account on that Mac.",
+];

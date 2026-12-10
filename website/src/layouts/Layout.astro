@@ -52,6 +52,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://screensharingremote.app/og-image.png" />
     <meta name="twitter:image:alt" content="Screen Sharing Remote: your Mac, on your iPhone, under your finger." />
+    <script is:inline src="/webmcp.js" defer></script>
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>
