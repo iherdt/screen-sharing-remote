@@ -1,7 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
-import { APP_STORE_URL, SOURCE_URL, features, faq } from "../data/site";
+import { APP_STORE_URL, APP_STORE_CANONICAL_URL, SOURCE_URL, features, faq } from "../data/site";
 
 // Structured data for search engines. It states only what this page itself says.
 const jsonLd = [
@@ -14,7 +14,8 @@ const jsonLd = [
       "An iPhone and iPad client for Apple Screen Sharing. See your Mac's screen and control it from the touchscreen, with taps that land exactly where you touch and one-finger scrolling.",
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "iOS 15 or later, iPadOS 15 or later",
-    installUrl: APP_STORE_URL,
+    installUrl: APP_STORE_CANONICAL_URL,
+    sameAs: [APP_STORE_CANONICAL_URL, SOURCE_URL],
     image: "https://screensharingremote.app/icon-512.png",
     offers: { "@type": "Offer", price: "0.99", priceCurrency: "USD" },
     author: { "@type": "Person", name: "Ilja Herdt" },
@@ -39,7 +40,7 @@ const jsonLd = [
 ];
 ---
 
-<Layout jsonLd={jsonLd}>
+<Layout jsonLd={jsonLd} markdown="/index.md">
   <header class="wrap hero">
     <img class="icon" src="/app-icon.png" alt="Screen Sharing Remote app icon" width="96" height="96" />
     <h1>Your Mac, on your iPhone,<br /><span class="grad">under your finger.</span></h1>
@@ -54,6 +55,7 @@ const jsonLd = [
     <p class="hint">$0.99 on the App Store. Open source under GPLv3.</p>
   </header>
 
+  <main>
   <section class="wrap features" id="features">
     <h2>Remote control that feels native</h2>
     <p class="lead">
@@ -96,10 +98,14 @@ const jsonLd = [
     </div>
   </section>
 
+  </main>
+
   <footer class="wrap">
     <nav>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/terms">Terms of Use</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
       <a href={SOURCE_URL}>Source Code (GPLv3)</a>
     </nav>
     <p>

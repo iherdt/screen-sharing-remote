@@ -2,6 +2,9 @@
 // made once.
 
 export const APP_STORE_URL = "https://apps.apple.com/app/id6833296367";
+// The App Store's own address for the listing, without the storefront redirect, for machine
+// readers (structured data, llms.txt).
+export const APP_STORE_CANONICAL_URL = "https://apps.apple.com/us/app/screen-sharing-remote/id6833296367";
 export const SOURCE_URL = "https://github.com/iherdt/screen-sharing-remote";
 
 export const features = [

@@ -1,0 +1,71 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { APP_STORE_URL, SOURCE_URL } from "../data/site";
+---
+
+<Layout
+  title="About | Screen Sharing Remote"
+  description="Who makes Screen Sharing Remote, the iPhone and iPad client for Apple Screen Sharing, and why."
+>
+  <main class="wrap">
+    <h1>About</h1>
+
+    <h2>The app</h2>
+    <p>
+      Screen Sharing Remote shows your Mac's screen on your iPhone or iPad and lets you control
+      it from the touchscreen, over the Screen Sharing protocol that Macs already use with each
+      other. It is built around one feeling: touch that lands. Taps click where your finger is,
+      one finger scrolls as on iPhone, and every touch sample reaches the Mac.
+    </p>
+
+    <h2>Who makes it</h2>
+    <p>
+      Screen Sharing Remote is made by Ilja Herdt, an independent developer. It exists because
+      remote desktop apps tend to feel imprecise under a finger, and that is the one thing this
+      app sets out to fix.
+    </p>
+
+    <h2>Open source</h2>
+    <p>
+      The complete source code of the App Store app is published under the GPLv3 license on
+      <a href={SOURCE_URL}>GitHub</a>. It builds on an existing open source Screen Sharing
+      client, as the license notice in the repository records. You can
+      <a href={APP_STORE_URL}>buy it on the App Store</a> for $0.99 or build it yourself.
+    </p>
+
+    <h2>Not Apple</h2>
+    <p>
+      Screen Sharing Remote is an independent app and is not affiliated with or endorsed by
+      Apple Inc.
+    </p>
+
+    <p class="back"><a href="/">← Back to Screen Sharing Remote</a></p>
+  </main>
+</Layout>
+
+<style>
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 20px 80px;
+  }
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--text-3);
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 26px 0 8px;
+  }
+  p {
+    color: var(--text-2);
+    margin-bottom: 10px;
+  }
+  .back {
+    margin-top: 36px;
+  }
+</style>
