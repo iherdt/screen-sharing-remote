@@ -11,7 +11,7 @@ export const features = [
   {
     icon: "👉",
     title: "Scroll With One Finger",
-    body: "Swipe to scroll what's under your finger, just like on iPhone, with a smooth glide when you lift. Prefer a trackpad? Switch with one tap.",
+    body: "Swipe to scroll what's under your finger, just like on iPhone, with a smooth glide when you lift. Touch and hold to drag.",
   },
   {
     icon: "👆",
@@ -31,7 +31,7 @@ export const features = [
   {
     icon: "⌨️",
     title: "Full Keyboard and Gestures",
-    body: "Type, pinch, rotate, and drag. Trackpad mode is one tap away when you want fine control.",
+    body: "Type, pinch, rotate, and drag. Prefer a trackpad? Trackpad Mode is one tap away in the toolbar.",
   },
   {
     icon: "🔒",
@@ -51,7 +51,11 @@ export const faq = [
   },
   {
     q: "How does one-finger scrolling work?",
-    a: "Swipe with one finger to scroll what is under it, as on iPhone, with a glide when you lift. A tap clicks where you touch, and touch and hold starts a drag. To get trackpad mode back, where one finger moves the pointer, tap the One-Finger Scrolling button in the session toolbar or turn it off in Settings.",
+    a: "Swipe with one finger to scroll what is under it, as on iPhone, with a glide when you lift. A tap clicks where you touch, and touch and hold starts a drag. To use the app like a trackpad instead, switch to Trackpad Mode.",
+  },
+  {
+    q: "Can I use it like a trackpad?",
+    a: "Yes. Tap the Trackpad Mode switch in the session toolbar. One finger then moves the pointer, two fingers scroll, and a tap clicks where the pointer is instead of where you touch. Tap it again for touch mode, where one finger scrolls. In Settings, Control, the two halves are separate switches: One-Finger Scrolling and Click at Pointer.",
   },
   {
     q: "Does it work on iPad?",

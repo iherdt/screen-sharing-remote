@@ -9,9 +9,9 @@
 - Download: https://apps.apple.com/us/app/screen-sharing-remote/id6833296367 (App Store)
 - Source code: https://github.com/iherdt/screen-sharing-remote (GPLv3, the complete source of the App Store app)
 - Needs: a Mac with Screen Sharing turned on (System Settings, General, Sharing) that the iPhone can reach, on the same network or through a VPN; sign in with a user account on that Mac
-- Input: exact taps, one-finger scrolling with a glide (on by default, switch in the session toolbar or Settings), trackpad mode, full keyboard, pinch to zoom, rotation, two-finger scrolling, drag
+- Input: exact taps, one-finger scrolling with a glide (touch mode, the default), Trackpad Mode (one switch in the session toolbar: one finger moves the pointer and a tap clicks where the pointer is), full keyboard, pinch to zoom, rotation, two-finger scrolling, drag
 - Privacy: no account, no analytics, no advertising, no tracking, no server run by the developer. Screen contents, input and passwords travel only between the iPhone and the Mac. App Store privacy label: Data Not Collected.
-- Current version: 1.1 (adds one-finger scrolling)
+- Current version: 1.2 (adds Trackpad Mode, with the classic tap that clicks where the pointer is)
 - Developer: Ilja Herdt, independent developer
 - Contact: issues on https://github.com/iherdt/screen-sharing-remote/issues
 
