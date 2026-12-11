@@ -36,14 +36,20 @@ final class AppSettings {
     /// A one-finger swipe scrolls, as on iPhone. Off: one finger moves the
     /// pointer like a trackpad and scrolling takes two fingers.
     var oneFingerScrolls: Bool {
-        didSet { store.set(oneFingerScrolls, for: Key.oneFingerScrolls) }
+        didSet {
+            store.set(oneFingerScrolls, for: Key.oneFingerScrolls)
+            if oneFingerScrolls, tapClicksAtPointer { tapClicksAtPointer = false }
+        }
     }
 
     /// A tap clicks where the pointer is, as on a trackpad, instead of where
-    /// the finger touches. Independent of one-finger scrolling: with both on,
-    /// swipes and presses still act under the finger and only taps stay put.
+    /// the finger touches. One-finger scrolling moves the pointer under the
+    /// finger on every touch, so only one of the two can be on.
     var tapClicksAtPointer: Bool {
-        didSet { store.set(tapClicksAtPointer, for: Key.tapClicksAtPointer) }
+        didSet {
+            store.set(tapClicksAtPointer, for: Key.tapClicksAtPointer)
+            if tapClicksAtPointer, oneFingerScrolls { oneFingerScrolls = false }
+        }
     }
 
     var pictureFillsScreen: Bool {

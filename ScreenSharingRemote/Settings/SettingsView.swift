@@ -88,7 +88,7 @@ private struct ControlSettingsView: View {
                 } footer: {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("When One-Finger Scrolling is off, one finger moves the pointer and two fingers scroll.")
-                        Text("With Click at Pointer on, a tap clicks where the pointer is, not where you touch.")
+                        Text("With Click at Pointer on, a tap clicks where the pointer is, not where you touch. Only one of the two can be on.")
                     }
                 }
                 #endif

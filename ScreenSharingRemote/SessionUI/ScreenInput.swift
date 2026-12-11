@@ -387,21 +387,18 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         /// The touch landed on a moving scroll glide and stopped it, so
         /// lifting it again is not a click.
         let stoppedGlide: Bool
-        /// Click at Pointer: a tap clicks where the pointer already is.
-        let clicksAtPointer: Bool
         var last: CGPoint
         var phase = Phase.pending
         var travel: CGFloat = 0
         private var samples: [(point: CGPoint, time: TimeInterval)]
 
-        init(touch: UITouch, location: CGPoint, pointer: CGPoint, scrolls: Bool, stoppedGlide: Bool, clicksAtPointer: Bool) {
+        init(touch: UITouch, location: CGPoint, pointer: CGPoint, scrolls: Bool, stoppedGlide: Bool) {
             self.touch = touch
             start = location
             startTime = touch.timestamp
             startPointer = pointer
             self.scrolls = scrolls
             self.stoppedGlide = stoppedGlide
-            self.clicksAtPointer = clicksAtPointer
             last = location
             samples = [(location, touch.timestamp)]
         }
@@ -437,20 +434,15 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
         }
         let location = touch.location(in: view)
         let scrolls = AppSettings.shared.oneFingerScrolls && controller.isControlling
-        let clicksAtPointer = AppSettings.shared.tapClicksAtPointer
         let pointer = controller.pointerPosition
         // With one-finger scrolling the pointer cannot be moved on its own,
         // so it jumps under the finger as soon as the finger comes down:
         // the tap, scroll, press or two-finger gesture that follows then
-        // acts on what is being touched. With Click at Pointer a tap must
-        // not move it, so the jump waits until the touch turns into a swipe
-        // or a press.
-        if scrolls, !clicksAtPointer, view.imageRect.contains(location) {
+        // acts on what is being touched.
+        if scrolls, view.imageRect.contains(location) {
             controller.movePointer(to: touchPoint(for: location))
         }
-        let next = Finger(
-            touch: touch, location: location, pointer: pointer, scrolls: scrolls, stoppedGlide: scrolls && stopsGlide,
-            clicksAtPointer: clicksAtPointer)
+        let next = Finger(touch: touch, location: location, pointer: pointer, scrolls: scrolls, stoppedGlide: scrolls && stopsGlide)
         finger = next
         guard controller.isControlling else { return }
         view.pressIndicator.beginHold(delay: Self.pressIndicatorDelay, duration: Self.pressHold - Self.pressIndicatorDelay)
@@ -476,10 +468,6 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
                 // The travel up to here told a swipe from a tap. It is not
                 // scrolled, so the content does not jump when the swipe starts.
                 finger.phase = .scrolling
-                if finger.clicksAtPointer, view.imageRect.contains(finger.start) {
-                    // The jump held back on touch down: scroll what was touched.
-                    controller.movePointer(to: touchPoint(for: finger.start))
-                }
                 oneFingerScroll = ScrollStream(usesPhases: controller.sendsGesturesToMac)
                 return
             }
@@ -526,7 +514,8 @@ final class ScreenInput: NSObject, UIGestureRecognizerDelegate, UIPointerInterac
             // pointer jumps to the finger. Taps outside the image (letterbox),
             // and every tap with Click at Pointer on, keep the classic
             // trackpad behavior: click where the pointer is.
-            if !finger.clicksAtPointer, view.imageRect.contains(finger.start) {
+            let clicksAtPointer = !finger.scrolls && AppSettings.shared.tapClicksAtPointer
+            if !clicksAtPointer, view.imageRect.contains(finger.start) {
                 controller.movePointer(to: touchPoint(for: finger.start))
             } else {
                 controller.movePointer(to: finger.startPointer)
