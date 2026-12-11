@@ -2,3 +2,9 @@
 # Point automated readers at the sitemap and the markdown copy of the homepage (RFC 8288).
 /
   Link: </sitemap.xml>; rel="sitemap", </index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain"
+
+# The resource catalogs are read by tools on other sites.
+/.well-known/ard.json
+  Access-Control-Allow-Origin: *
+/.well-known/ai-catalog.json
+  Access-Control-Allow-Origin: *

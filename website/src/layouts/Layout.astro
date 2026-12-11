@@ -8,8 +8,6 @@ interface Props {
   jsonLd?: object | object[];
   /** Keep the page out of search results (the not-found page). */
   noindex?: boolean;
-  /** Address of this page's markdown twin, when it has one. */
-  markdown?: string;
 }
 
 const {
@@ -17,8 +15,10 @@ const {
   description = "An iPhone client for Apple Screen Sharing. Taps land exactly where you touch, fast strokes never drop points, and your iPhone talks directly to your Mac. No account, no analytics.",
   jsonLd,
   noindex = false,
-  markdown,
 } = Astro.props;
+
+// Every page has a Markdown version beside it (tools/markdown-twins.mjs): "/about/" -> "/about.md".
+const markdown = Astro.url.pathname === "/" ? "/index.md" : Astro.url.pathname.replace(/\/$/, "") + ".md";
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -36,7 +36,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <link rel="manifest" href="/site.webmanifest" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <meta name="apple-itunes-app" content="app-id=6833296367" />
-    {markdown && <link rel="alternate" type="text/markdown" href={markdown} />}
+    {!noindex && <link rel="alternate" type="text/markdown" href={markdown} title="This page in Markdown" />}
+    <link rel="ard" href="/.well-known/ard.json" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="Screen Sharing Remote summary for AI assistants" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
