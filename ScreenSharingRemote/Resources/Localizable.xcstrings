@@ -16223,6 +16223,310 @@
         }
       }
     },
+    "Click at Pointer" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النقر عند المؤشر"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щракване при показалеца"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "পয়েন্টারে ক্লিক"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic al punter"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknutí na místě ukazatele"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik ved markøren"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken am Zeiger"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κλικ στον δείκτη"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic en el puntero"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic en el puntero"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikkaus osoittimen kohdalla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic au pointeur"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic au pointeur"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "પૉઇન્ટર પર ક્લિક"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לחיצה במיקום המצביע"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "पॉइंटर पर क्लिक"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik na mjestu pokazivača"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kattintás a mutatónál"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik di Penunjuk"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic sul puntatore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポインタの位置でクリック"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Меңзер орнында басу"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಪಾಯಿಂಟರ್‌ನಲ್ಲಿ ಕ್ಲಿಕ್"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포인터 위치에서 클릭"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spustelėjimas ties žymekliu"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "പോയിന്ററിൽ ക്ലിക്ക്"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "पॉइंटरवर क्लिक"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik pada Penuding"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikk ved pekeren"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikken bij aanwijzer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ପଏଣ୍ଟରରେ କ୍ଲିକ୍"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਪੁਆਇੰਟਰ ’ਤੇ ਕਲਿੱਕ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknięcie we wskaźniku"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clicar no Ponteiro"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clicar no ponteiro"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clic la cursor"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажатие в месте указателя"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknutie na mieste ukazovateľa"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik na mestu kazalca"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicka vid pekaren"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "பாயிண்டரில் கிளிக்"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "పాయింటర్ వద్ద క్లిక్"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกที่ตัวชี้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İmleçte Tıklama"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Натискання в місці вказівника"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "پوائنٹر پر کلک"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bấm tại con trỏ"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在指標位置點按"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在指针处点按"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在指標位置點按"
+          }
+        }
+      }
+    },
     "Clipboard" : {
       "localizations" : {
         "ar" : {
@@ -113964,6 +114268,310 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Windows 鍵"
+          }
+        }
+      }
+    },
+    "With Click at Pointer on, a tap clicks where the pointer is, not where you touch." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند تشغيل «النقر عند المؤشر»، ينقر اللمس حيث يوجد المؤشر وليس حيث تلمس."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когато „Щракване при показалеца“ е включено, докосването щраква там, където е показалецът, а не където докосвате."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“পয়েন্টারে ক্লিক” চালু থাকলে, ট্যাপ করলে যেখানে পয়েন্টার আছে সেখানে ক্লিক হয়, যেখানে ছোঁন সেখানে নয়।"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amb «Clic al punter» activat, un toc fa clic on és el punter, no on toqueu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je volba „Kliknutí na místě ukazatele“ zapnutá, klepnutí klikne tam, kde je ukazatel, ne tam, kam se dotknete."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når “Klik ved markøren” er slået til, klikker et tryk der, hvor markøren er, ikke der, hvor du rører."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn „Klicken am Zeiger“ aktiviert ist, klickt ein Tippen dort, wo der Zeiger ist, nicht dort, wo du tippst."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν το «Κλικ στον δείκτη» είναι ενεργό, ένα άγγιγμα κάνει κλικ εκεί που βρίσκεται ο δείκτης, όχι εκεί που αγγίζετε."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con «Clic en el puntero» activado, un toque hace clic donde está el puntero, no donde tocas."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con “Clic en el puntero” activado, un toque hace clic donde está el puntero, no donde tocas."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun ”Klikkaus osoittimen kohdalla” on päällä, napautus klikkaa siinä, missä osoitin on, eikä siinä, mihin kosketat."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque « Clic au pointeur » est activé, un toucher clique là où se trouve le pointeur, et non là où vous touchez."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque « Clic au pointeur » est activé, un toucher clique là où se trouve le pointeur, et non là où vous touchez."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“પૉઇન્ટર પર ક્લિક” ચાલુ હોય ત્યારે, ટૅપ જ્યાં પૉઇન્ટર છે ત્યાં ક્લિક કરે છે, તમે જ્યાં સ્પર્શ કરો ત્યાં નહીં."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כאשר ״לחיצה במיקום המצביע״ מופעלת, הקשה לוחצת היכן שהמצביע נמצא ולא היכן שנגעת."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“पॉइंटर पर क्लिक” चालू होने पर, टैप वहाँ क्लिक करता है जहाँ पॉइंटर है, वहाँ नहीं जहाँ आप छूते हैं।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kad je „Klik na mjestu pokazivača” uključen, dodir klikne ondje gdje je pokazivač, a ne ondje gdje dodirnete."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ha a „Kattintás a mutatónál” be van kapcsolva, a koppintás ott kattint, ahol a mutató van, nem ott, ahol megérinti."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat “Klik di Penunjuk” nyala, ketukan mengeklik di tempat penunjuk berada, bukan di tempat yang Anda sentuh."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando “Clic sul puntatore” è attivo, un tocco fa clic dove si trova il puntatore, non dove tocchi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ポインタの位置でクリック」がオンのときは、タップすると触れた場所ではなくポインタの位置でクリックします。"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Меңзер орнында басу» қосулы болғанда, түрту сіз тиген жерде емес, меңзер тұрған жерде басады."
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ಪಾಯಿಂಟರ್‌ನಲ್ಲಿ ಕ್ಲಿಕ್” ಆನ್ ಆಗಿರುವಾಗ, ಟ್ಯಾಪ್ ನೀವು ಸ್ಪರ್ಶಿಸಿದಲ್ಲಿ ಅಲ್ಲ, ಪಾಯಿಂಟರ್ ಇರುವಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡುತ್ತದೆ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "‘포인터 위치에서 클릭’이 켜져 있으면 탭할 때 터치한 곳이 아니라 포인터가 있는 곳을 클릭합니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kai „Spustelėjimas ties žymekliu“ įjungtas, bakstelėjimas spusteli ten, kur yra žymeklis, o ne ten, kur paliečiate."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“പോയിന്ററിൽ ക്ലിക്ക്” ഓണായിരിക്കുമ്പോൾ, ടാപ്പ് നിങ്ങൾ സ്പർശിക്കുന്നിടത്തല്ല, പോയിന്റർ ഉള്ളിടത്ത് ക്ലിക്ക് ചെയ്യുന്നു."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“पॉइंटरवर क्लिक” चालू असताना, टॅप तुम्ही जिथे स्पर्श करता तिथे नाही तर पॉइंटर जिथे आहे तिथे क्लिक करतो."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apabila “Klik pada Penuding” dihidupkan, ketikan mengklik di tempat penuding berada, bukan di tempat anda sentuh."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når «Klikk ved pekeren» er på, klikker et trykk der pekeren er, ikke der du berører."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als ‘Klikken bij aanwijzer’ aan staat, klikt een tik waar de aanwijzer is, niet waar je aanraakt."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ପଏଣ୍ଟରରେ କ୍ଲିକ୍” ଚାଲୁ ଥିବାବେଳେ, ଟାପ୍ ଆପଣ ଯେଉଁଠି ଛୁଅଁନ୍ତି ସେଠାରେ ନୁହେଁ, ପଏଣ୍ଟର ଯେଉଁଠି ଅଛି ସେଠାରେ କ୍ଲିକ୍ କରେ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“ਪੁਆਇੰਟਰ ’ਤੇ ਕਲਿੱਕ” ਚਾਲੂ ਹੋਣ ’ਤੇ, ਟੈਪ ਉੱਥੇ ਕਲਿੱਕ ਕਰਦਾ ਹੈ ਜਿੱਥੇ ਪੁਆਇੰਟਰ ਹੈ, ਉੱਥੇ ਨਹੀਂ ਜਿੱਥੇ ਤੁਸੀਂ ਛੂਹਦੇ ਹੋ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy opcja „Kliknięcie we wskaźniku” jest włączona, stuknięcie klika tam, gdzie jest wskaźnik, a nie tam, gdzie dotykasz."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Com “Clicar no Ponteiro” ativado, um toque clica onde está o ponteiro, não onde você toca."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Com “Clicar no ponteiro” ativado, um toque clica onde está o ponteiro, não onde toca."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Când „Clic la cursor” este activat, o atingere face clic acolo unde este cursorul, nu unde atingeți."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда «Нажатие в месте указателя» включено, касание нажимает там, где находится указатель, а не там, где вы коснулись."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keď je možnosť „Kliknutie na mieste ukazovateľa“ zapnutá, klepnutie klikne tam, kde je ukazovateľ, nie tam, kde sa dotknete."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ko je možnost »Klik na mestu kazalca« vklopljena, dotik klikne tam, kjer je kazalec, ne tam, kjer se dotaknete."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När ”Klicka vid pekaren” är på klickar ett tryck där pekaren är, inte där du rör."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“பாயிண்டரில் கிளிக்” ஆன் ஆக இருக்கும்போது, தட்டுதல் நீங்கள் தொடும் இடத்தில் அல்ல, பாயிண்டர் இருக்கும் இடத்தில் கிளிக் செய்யும்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“పాయింటర్ వద్ద క్లిక్” ఆన్‌లో ఉన్నప్పుడు, ట్యాప్ మీరు తాకిన చోట కాకుండా పాయింటర్ ఉన్న చోట క్లిక్ చేస్తుంది."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อเปิด “คลิกที่ตัวชี้” การแตะจะคลิกที่ตำแหน่งของตัวชี้ ไม่ใช่ตำแหน่งที่คุณแตะ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“İmleçte Tıklama” açıkken dokunma, dokunduğunuz yere değil imlecin bulunduğu yere tıklar."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коли «Натискання в місці вказівника» увімкнено, дотик натискає там, де вказівник, а не там, де ви торкаєтеся."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جب ”پوائنٹر پر کلک“ آن ہو تو ٹیپ وہاں کلک کرتا ہے جہاں پوائنٹر ہے، وہاں نہیں جہاں آپ چھوتے ہیں۔"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi bật “Bấm tại con trỏ”, chạm sẽ bấm tại vị trí con trỏ, không phải nơi bạn chạm."
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟「在指標位置點按」時，輕點會在指標所在位置點按，而非你觸碰的位置。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开“在指针处点按”时，轻点会在指针所在位置点按，而不是你触碰的位置。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟「在指標位置點按」時，輕點會在指標所在位置點按，而非你觸碰的位置。"
           }
         }
       }

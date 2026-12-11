@@ -77,13 +77,19 @@ private struct ControlSettingsView: View {
                     Toggle(isOn: Binding(get: { settings.oneFingerScrolls }, set: { settings.oneFingerScrolls = $0 })) {
                         Label("One-Finger Scrolling", systemImage: "hand.draw")
                     }
+                    Toggle(isOn: Binding(get: { settings.tapClicksAtPointer }, set: { settings.tapClicksAtPointer = $0 })) {
+                        Label("Click at Pointer", systemImage: "cursorarrow.click")
+                    }
                     Toggle(isOn: Binding(get: { settings.pinchZooms }, set: { settings.pinchZooms = $0 })) {
                         Label("Pinch to Zoom", systemImage: "arrow.up.left.and.down.right.magnifyingglass")
                     }
                 } header: {
                     Text("Behavior")
                 } footer: {
-                    Text("When One-Finger Scrolling is off, one finger moves the pointer and two fingers scroll.")
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("When One-Finger Scrolling is off, one finger moves the pointer and two fingers scroll.")
+                        Text("With Click at Pointer on, a tap clicks where the pointer is, not where you touch.")
+                    }
                 }
                 #endif
             }

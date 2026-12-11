@@ -13,6 +13,7 @@ final class AppSettings {
         static let cursorStyle = "cursorStyle"
         static let pinchZooms = "pinchZooms"
         static let oneFingerScrolls = "oneFingerScrolls"
+        static let tapClicksAtPointer = "tapClicksAtPointer"
         static let pictureFillsScreen = "pictureFillsScreen"
         static let computerLayout = "computerLayout"
         static let computerOrder = "computerOrder"
@@ -36,6 +37,13 @@ final class AppSettings {
     /// pointer like a trackpad and scrolling takes two fingers.
     var oneFingerScrolls: Bool {
         didSet { store.set(oneFingerScrolls, for: Key.oneFingerScrolls) }
+    }
+
+    /// A tap clicks where the pointer is, as on a trackpad, instead of where
+    /// the finger touches. Independent of one-finger scrolling: with both on,
+    /// swipes and presses still act under the finger and only taps stay put.
+    var tapClicksAtPointer: Bool {
+        didSet { store.set(tapClicksAtPointer, for: Key.tapClicksAtPointer) }
     }
 
     var pictureFillsScreen: Bool {
@@ -75,6 +83,7 @@ final class AppSettings {
         #if os(iOS)
         pinchZooms = store.value(Bool.self, for: Key.pinchZooms) ?? (UIDevice.current.userInterfaceIdiom == .phone)
         oneFingerScrolls = store.value(Bool.self, for: Key.oneFingerScrolls) ?? true
+        tapClicksAtPointer = store.value(Bool.self, for: Key.tapClicksAtPointer) ?? false
         pictureFillsScreen = store.value(Bool.self, for: Key.pictureFillsScreen) ?? true
         #endif
         computerLayout = store.value(ComputerLayout.self, for: Key.computerLayout) ?? .grid
