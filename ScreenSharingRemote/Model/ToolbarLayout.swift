@@ -36,14 +36,20 @@ final class ToolbarLayout {
         self.defaultBar = defaultBar
         // Version 1.2 put the Trackpad Mode switch in the bar where the
         // One-Finger Scrolling button was. A bar arranged before then gets the
-        // same swap once; after that it is the user's to arrange.
-        let swapKey = key + ".swappedInTrackpadMode"
-        let swaps = store.value(Bool.self, for: swapKey) != true
-        if swaps { store.set(true, for: swapKey) }
+        // switch once: in that button's place, or else just before the
+        // keyboard button, as in the default bar. After that it is the
+        // user's to arrange.
+        let addKey = key + ".addedTrackpadMode"
+        let adds = store.value(Bool.self, for: addKey) != true
+        if adds { store.set(true, for: addKey) }
         if let stored = store.value([String].self, for: key) {
             var commands = stored.compactMap(SessionCommand.init(rawValue:))
-            if swaps, !commands.contains(.trackpadMode), let index = commands.firstIndex(of: .oneFingerScroll) {
-                commands[index] = .trackpadMode
+            if adds, defaultBar.contains(.trackpadMode), !commands.contains(.trackpadMode) {
+                if let index = commands.firstIndex(of: .oneFingerScroll) {
+                    commands[index] = .trackpadMode
+                } else {
+                    commands.insert(.trackpadMode, at: commands.firstIndex(of: .keyboard) ?? commands.endIndex)
+                }
                 store.set(commands.map(\.rawValue), for: key)
             }
             bar = commands
