@@ -5,11 +5,11 @@ import SwiftUI
 @Perceptible
 final class ToolbarLayout {
     static let mac = ToolbarLayout(
-        platform: .mac, key: "SessionToolbar", defaultBar: [.displays, .audio, .pointerLock, .oneFingerScroll, .keyboard, .clipboard])
+        platform: .mac, key: "SessionToolbar", defaultBar: [.displays, .audio, .pointerLock, .trackpadMode, .keyboard, .clipboard])
     static let iOS = ToolbarLayout(
         platform: .iOS, key: "SessionToolbar.iOS", defaultBar: [.pointerLock, .keyboard, .home, .appSwitcher, .clipboard])
     static let pc = ToolbarLayout(
-        platform: .pc, key: "SessionToolbar.PC", defaultBar: [.displays, .audio, .pointerLock, .oneFingerScroll, .keyboard, .clipboard])
+        platform: .pc, key: "SessionToolbar.PC", defaultBar: [.displays, .audio, .pointerLock, .trackpadMode, .keyboard, .clipboard])
 
     static func layout(for controller: SessionController) -> ToolbarLayout {
         switch controller.platform {
@@ -34,8 +34,19 @@ final class ToolbarLayout {
         self.key = key
         let defaultBar = defaultBar.filter { $0.applies(to: platform) }
         self.defaultBar = defaultBar
+        // Version 1.2 put the Trackpad Mode switch in the bar where the
+        // One-Finger Scrolling button was. A bar arranged before then gets the
+        // same swap once; after that it is the user's to arrange.
+        let swapKey = key + ".swappedInTrackpadMode"
+        let swaps = store.value(Bool.self, for: swapKey) != true
+        if swaps { store.set(true, for: swapKey) }
         if let stored = store.value([String].self, for: key) {
-            bar = stored.compactMap(SessionCommand.init(rawValue:))
+            var commands = stored.compactMap(SessionCommand.init(rawValue:))
+            if swaps, !commands.contains(.trackpadMode), let index = commands.firstIndex(of: .oneFingerScroll) {
+                commands[index] = .trackpadMode
+                store.set(commands.map(\.rawValue), for: key)
+            }
+            bar = commands
             isCustomized = true
         } else {
             bar = defaultBar

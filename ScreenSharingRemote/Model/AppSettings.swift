@@ -52,6 +52,20 @@ final class AppSettings {
         }
     }
 
+    /// The one switch between the two ways to use a session. Trackpad mode:
+    /// one finger moves the pointer and a tap clicks where it is. Off is
+    /// touch mode: one finger scrolls and a tap clicks where it lands.
+    var usesTrackpadMode: Bool {
+        get { tapClicksAtPointer && !oneFingerScrolls }
+        set {
+            if newValue {
+                tapClicksAtPointer = true
+            } else {
+                oneFingerScrolls = true
+            }
+        }
+    }
+
     var pictureFillsScreen: Bool {
         didSet { store.set(pictureFillsScreen, for: Key.pictureFillsScreen) }
     }

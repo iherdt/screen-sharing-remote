@@ -6,7 +6,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
     case audio, sendAudio
     case nativeTouch
     case observe = "control"
-    case pointerLock, oneFingerScroll, tapAtPointer, keyboard
+    case pointerLock, oneFingerScroll, trackpadMode, keyboard
     case missionControl, appWindows, showDesktop, launchpad
     case home, appSwitcher, lock
     case clipboard
@@ -28,7 +28,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .pointerLock: "Pointer Lock"
         case .nativeTouch: "Native Touch"
         case .oneFingerScroll: "One-Finger Scrolling"
-        case .tapAtPointer: "Click at Pointer"
+        case .trackpadMode: "Trackpad Mode"
         case .keyboard: "Keyboard"
         case .missionControl, .appWindows, .showDesktop, .launchpad: systemCommand!.title
         case .home: "Home Screen"
@@ -53,7 +53,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .pointerLock: "computermouse"
         case .nativeTouch: "hand.tap"
         case .oneFingerScroll: "hand.draw"
-        case .tapAtPointer: "cursorarrow.click"
+        case .trackpadMode: "cursorarrow.motionlines"
         case .keyboard: "keyboard"
         case .missionControl, .appWindows, .showDesktop, .launchpad: systemCommand!.systemImage
         case .home: "house"
@@ -68,7 +68,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         switch self {
         case .zoomMode, .scale, .displays, .quality, .resolution, .hdr: .view
         case .audio, .sendAudio: .sound
-        case .observe, .pointerLock, .nativeTouch, .oneFingerScroll, .tapAtPointer, .keyboard, .missionControl, .appWindows,
+        case .observe, .pointerLock, .nativeTouch, .oneFingerScroll, .trackpadMode, .keyboard, .missionControl, .appWindows,
             .showDesktop, .launchpad, .home, .appSwitcher, .lock:
             .control
         case .clipboard: .clipboard
@@ -96,9 +96,9 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .keyboard: true
         case .nativeTouch: platform == .pc
         // An iPhone or iPad is always touched directly, so there is nothing to switch.
-        case .oneFingerScroll, .tapAtPointer: platform != .iOS
+        case .oneFingerScroll, .trackpadMode: platform != .iOS
         #else
-        case .keyboard, .nativeTouch, .oneFingerScroll, .tapAtPointer: false
+        case .keyboard, .nativeTouch, .oneFingerScroll, .trackpadMode: false
         #endif
         }
     }
@@ -120,7 +120,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
             return controller.usesHighPerformance && controller.displaySupportsHDR && offers(.highPerformance)
                 && controller.networkSupportsHDR
         case .observe: return offers(.control) && offers(.observe)
-        case .keyboard, .lock, .oneFingerScroll, .tapAtPointer: return offers(.control)
+        case .keyboard, .lock, .oneFingerScroll, .trackpadMode: return offers(.control)
         case .nativeTouch: return capabilities.contains(.touch)
         #if os(iOS)
         case .pointerLock: return offers(.control) && PointerLock.hasMouse
@@ -144,7 +144,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .hdr: return controller.canUseHDR
         case .observe: return controller.capabilities.contains(.control)
         case .pointerLock: return controller.canLockPointer
-        case .nativeTouch, .oneFingerScroll, .tapAtPointer, .keyboard, .missionControl, .appWindows, .showDesktop, .launchpad,
+        case .nativeTouch, .oneFingerScroll, .trackpadMode, .keyboard, .missionControl, .appWindows, .showDesktop, .launchpad,
             .home, .appSwitcher, .lock:
             return controller.isControlling
         }
@@ -256,9 +256,9 @@ struct SessionCommandView: View {
             #else
             EmptyView()
             #endif
-        case .tapAtPointer:
+        case .trackpadMode:
             #if os(iOS)
-            toggle(isOn: Binding(get: { settings.tapClicksAtPointer }, set: { settings.tapClicksAtPointer = $0 }))
+            toggle(isOn: Binding(get: { settings.usesTrackpadMode }, set: { settings.usesTrackpadMode = $0 }))
             #else
             EmptyView()
             #endif

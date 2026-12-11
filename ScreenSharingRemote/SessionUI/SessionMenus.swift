@@ -223,7 +223,7 @@ struct SessionMoreMenuContent: View {
                 if !commands.isEmpty {
                     Menu {
                         if category == .control {
-                            let local: [SessionCommand] = [.observe, .pointerLock, .nativeTouch, .oneFingerScroll, .tapAtPointer, .keyboard]
+                            let local: [SessionCommand] = [.observe, .pointerLock, .nativeTouch, .trackpadMode, .oneFingerScroll, .keyboard]
                             Section {
                                 items(commands.filter { local.contains($0) })
                             }
